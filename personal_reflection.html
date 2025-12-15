@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Reflection</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f8;
+    color: #333;
+}
+
+nav {
+    background: #111;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav .logo {
+    color: #fff;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav ul li a:hover {
+    color: #4CAF50;
+}
+
+.hero {
+    height: 65vh;
+    background-image:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("images/faith2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero h1 {
+    color: #fff;
+    font-size: 3.2em;
+    max-width: 900px;
+    line-height: 1.2;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+.section {
+    background: #fff;
+    padding: 30px;
+    margin-bottom: 35px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.section h2 {
+    color: #4CAF50;
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+.section p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #555;
+}
+
+.quote {
+    margin-top: 20px;
+    padding: 20px;
+    background: #f9f9f9;
+    border-left: 5px solid #4CAF50;
+    font-style: italic;
+    color: #444;
+    border-radius: 8px;
+}
+
+.share {
+    background: linear-gradient(135deg, #4CAF50, #2e7d32);
+    color: #fff;
+    padding: 40px 25px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.share h3 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.share p {
+    font-size: 17px;
+    max-width: 700px;
+    margin: auto;
+}
+
+.share textarea {
+    width: 90%;
+    height: 160px;
+    margin-top: 20px;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+    resize: none;
+}
+
+.share button {
+    margin-top: 20px;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 30px;
+    background: #fff;
+    color: #2e7d32;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.share button:hover {
+    background: #e0e0e0;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Personal Reflections</div>
+    <ul>
+        <li><a href="personal_reflection.html">Reflection</a></li>
+        <li><a href="community_service.html">Community</a></li>
+        <li><a href="inspirational_portfolio.html">Portfolio</a></li>
+        <li><a href="educational_page.html">Education</a></li>
+        <li><a href="faith_technology.html">Faith & Tech</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <h1>Reflections on Faith, Integrity, and Responsible Digital Citizenship</h1>
+</section>
+
+<div class="container">
+
+    <div class="section">
+        <h2>Faith</h2>
+        <p>
+            Faith is believing in something greater than ourselves and trusting even when we cannot see the outcome. It guides our values, strengthens our purpose, and gives meaning to our actions in moments of uncertainty.
+        </p>
+        <div class="quote">
+            “Faith is taking the first step even when you don’t see the whole staircase.” — Martin Luther King Jr.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Integrity</h2>
+        <p>
+            Integrity is the commitment to honesty and moral principles. It means doing what is right even when it is difficult. In both real life and digital spaces, integrity builds trust and defines character.
+        </p>
+        <div class="quote">
+            “Integrity is doing the right thing, even when no one is watching.” — C.S. Lewis
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Responsible Digital Citizenship</h2>
+        <p>
+            Responsible digital citizenship is about using technology ethically and respectfully. Our online actions affect others, and being mindful helps create a positive and safe digital environment.
+        </p>
+        <div class="quote">
+            “The internet is a tool, not a place. We make it what it is.” — Anonymous
+        </div>
+    </div>
+
+    <div class="share">
+        <h3>Share Your Reflections</h3>
+        <p>Write your thoughts on faith, integrity, and digital responsibility below.</p>
+        <textarea placeholder="Write your thoughts here..."></textarea><br>
+        <button>Submit Reflection</button>
+    </div>
+
+</div>
+
+</body>
+</html>

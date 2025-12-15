@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inspirational Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f8;
+    color: #333;
+}
+
+nav {
+    background: #111;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav .logo {
+    color: #fff;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav ul li a:hover {
+    color: #4CAF50;
+}
+
+.hero {
+    height: 65vh;
+    background-image:
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url("images/light3.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero h1 {
+    color: #fff;
+    font-size: 3em;
+    max-width: 900px;
+    line-height: 1.2;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+.section {
+    background: #fff;
+    padding: 30px;
+    margin-bottom: 35px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.section h2 {
+    color: #4CAF50;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h3 {
+    color: #4CAF50;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.card p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #555;
+}
+
+.cta {
+    background: linear-gradient(135deg, #4CAF50, #2e7d32);
+    color: #fff;
+    padding: 50px 20px;
+    text-align: center;
+    border-radius: 20px;
+    margin-top: 60px;
+}
+
+.cta h3 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.cta p {
+    font-size: 18px;
+    max-width: 700px;
+    margin: auto;
+}
+
+.cta a {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 30px;
+    background: #fff;
+    color: #2e7d32;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 30px;
+}
+
+.cta a:hover {
+    background: #e0e0e0;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Inspirational Portfolio</div>
+    <ul>
+        <li><a href="personal_reflection.html">Reflection</a></li>
+        <li><a href="community_service.html">Community</a></li>
+        <li><a href="inspirational_portfolio.html">Portfolio</a></li>
+        <li><a href="educational_page.html">Education</a></li>
+        <li><a href="faith_technology.html">Faith & Tech</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <h1>The Light of the World: A Journey of Purpose</h1>
+</section>
+
+<div class="container">
+
+    <div class="section">
+        <h2>My Work</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Community Outreach</h3>
+                <p>Helping people in need by providing food, clothes, and support to those in underprivileged areas.</p>
+            </div>
+            <div class="card">
+                <h3>Environmental Projects</h3>
+                <p>Working on projects to keep our environment clean, like tree planting and recycling programs.</p>
+            </div>
+            <div class="card">
+                <h3>Youth Support</h3>
+                <p>Helping young people by offering mentorship, workshops, and guidance to help them grow and succeed.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>My Goals</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Helping Others</h3>
+                <p>I want to continue helping people by providing support, resources, and encouragement to those in need.</p>
+            </div>
+            <div class="card">
+                <h3>Taking Care of the Planet</h3>
+                <p>I aim to be more active in protecting the environment through sustainable projects and awareness campaigns.</p>
+            </div>
+            <div class="card">
+                <h3>Making Education Accessible</h3>
+                <p>I believe in making education available to everyone, and I want to help in any way I can.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>My Guiding Values</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Integrity</h3>
+                <p>I believe in being honest and fair, no matter the situation, and always doing the right thing.</p>
+            </div>
+            <div class="card">
+                <h3>Compassion</h3>
+                <p>Helping others with kindness and understanding is very important to me. I always try to put myself in others' shoes.</p>
+            </div>
+            <div class="card">
+                <h3>Excellence</h3>
+                <p>Striving to do my best in everything I do, whether it's my studies or helping others, and pushing myself to always improve.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="cta">
+        <h3>Join Me in Spreading Light</h3>
+        <p>Let's make the world a better place together! There are many ways to get involved, and every little bit helps.</p>
+        <a href="http://www.gadtc.edu.ph/">Get Involved</a>
+    </div>
+
+</div>
+
+</body>
+</html>
